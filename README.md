@@ -21,13 +21,6 @@ I like messing around with computers, trying out new software, and building thin
 
 
 
-### Projects
-
-Some stuff that I am working on:
-
-- **[Huawei HG8240T5 Research](https://github.com/zunobuilds/huawei-hg8240t5-research-legacy)** — Trying to find a backdoor into a retired Huawei Optical Network Router (ONR). This project is currently paused as I do not have the tools required to continue.
-
-
 ### Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
