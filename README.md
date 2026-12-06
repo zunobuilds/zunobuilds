@@ -21,7 +21,7 @@ I like messing around with computers, trying out new software, and building thin
 
 ### Projects
 
--[ZunoHost](github.com/zunobuilds/ZunoHost) An in-progress simplistic minecraft server host app intended for everyday users. Currently in very early development.
+-[ZunoHost](https://github.com/zunobuilds/ZunoHost) An in-progress simplistic minecraft server host app intended for everyday users. Currently in very early development.
 
 ### Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
